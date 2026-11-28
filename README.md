@@ -1,4 +1,4 @@
-# Notre cap
+# Taumata Budget
 
 Budget et plan patrimoine familial (PC et mobile). Site statique hébergé sur GitHub Pages, données dans Firebase (Authentication + Firestore).
 
@@ -7,7 +7,7 @@ Aucune donnée personnelle n'est dans ce dépôt : tout est stocké dans le comp
 ## Mise en route
 
 1. **Firebase** › console.firebase.google.com › ton projet
-   - Paramètres du projet › Vos applications › Ajouter une application Web (nom : Notre cap). Copie l'objet `firebaseConfig` dans `firebase-config.js`.
+   - Paramètres du projet › Vos applications › Ajouter une application Web (nom : Taumata Budget). Copie l'objet `firebaseConfig` dans `firebase-config.js`.
    - Authentication › Sign-in method › activer **Adresse e-mail/Mot de passe**.
    - Authentication › Paramètres › Domaines autorisés › ajouter `ravea1102.github.io` (site : https://ravea1102.github.io/appli-budget/).
    - Firestore Database › Règles : ajouter le bloc de `firestore.rules` (sans effacer les règles de l'autre site).
